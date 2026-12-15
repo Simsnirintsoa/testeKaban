@@ -1,0 +1,21 @@
+# Dépendances
+node_modules/
+
+# Variables d'environnement (seuls les .env.example sont versionnés)
+.env
+.env.*
+!.env.example
+
+# Base SQLite
+*.db
+*.db-journal
+
+# Builds et rapports
+dist/
+.next/
+coverage/
+*.tsbuildinfo
+
+# Divers
+*.log
+.DS_Store
