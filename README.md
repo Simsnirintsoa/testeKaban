@@ -4,6 +4,10 @@ Mini tableau de tâches façon Kanban (À faire, En cours, Terminé).
 - `backend/` : API REST NestJS
 - `frontend/` : interface Next.js (App Router)
 
+## Prérequis
+
+Node.js 20.9 ou plus récent et npm.
+
 ## Installation
 
 ```bash
@@ -39,6 +43,9 @@ npm run dev
 cd backend
 npm test           # tests unitaires de TasksService, Prisma simulé
 npm run test:e2e   # tests e2e sur une base séparée (prisma/test.db)
+
+cd ../frontend
+npm test           # store, sélecteurs et composant TaskCard
 ```
 
 ## Variables d'environnement
