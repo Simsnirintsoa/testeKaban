@@ -26,6 +26,14 @@ cd backend
 npm run start:dev
 ```
 
+## Tests
+
+```bash
+cd backend
+npm test           # tests unitaires de TasksService, Prisma simulé
+npm run test:e2e   # tests e2e sur une base séparée (prisma/test.db)
+```
+
 ## Variables d'environnement
 
 | Application | Variable | Rôle | Valeur d'exemple |
@@ -51,6 +59,7 @@ npm run start:dev
 | PATCH | `/tasks/:id` | 200 | 400, 404 |
 | PATCH | `/tasks/:id/status` | 200 | 400, 404 |
 | DELETE | `/tasks/:id` | 204 | 400, 404 |
+| GET | `/users` | 200 | |
 
 - Les trois filtres de la liste sont facultatifs et se combinent (ET). Une valeur invalide renvoie 400.
 - `search` cherche dans le titre. Avec SQLite, la casse est ignorée pour les lettres sans accent (« bug » trouve « Bug »), mais pas pour les lettres accentuées (« é » ne trouve pas « É »).
